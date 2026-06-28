@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Time Zones</title>
+    <link rel="stylesheet" href="clock-styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 World Clock</h1>
+        <p class="subtitle">Current time across different time zones</p>
+        
+        <div class="controls">
+            <button id="addZoneBtn" class="btn btn-add">+ Add Time Zone</button>
+            <button id="resetBtn" class="btn btn-reset">Reset to Default</button>
+        </div>
+
+        <div class="timezone-modal" id="timezoneModal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeModal">&times;</span>
+                <h2>Select Time Zone</h2>
+                <input type="text" id="timezoneSearch" placeholder="Search (e.g., New York, Tokyo, London)">
+                <div class="timezone-list" id="timezoneList"></div>
+            </div>
+        </div>
+
+        <div class="clocks-container" id="clocksContainer">
+            <!-- Clock cards will be added here dynamically -->
+        </div>
+    </div>
+
+    <script src="clock-script.js"></script>
+</body>
+</html>
